@@ -1,0 +1,10 @@
+<script setup lang="ts">
+import SearchBar from '@/components/SearchBar.vue';
+
+</script>
+
+<template>
+    <SearchBar></SearchBar>
+</template>
+
+<style lang="css" scoped></style>
