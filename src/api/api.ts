@@ -30,7 +30,7 @@ export async function getMatchlist(nametag: string, region: string) {
         try {
             const response = await fetch(`https://api.henrikdev.xyz/valorant/v3/matches/${region}/${name}/${tag}?api_key=${API_KEY}`, {
                 method: 'GET'
-            })
+            })  
 
             if (!response.ok) {
                 throw new Error('daaaaaaaaaaaaaaamn')

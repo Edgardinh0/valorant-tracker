@@ -11,13 +11,14 @@ export const usePlayerStore = defineStore('player', () => {
     const data = await getPlayerInfo(nameTag)
     player.value = data
     console.log(player.value)
+    console.log(player.value.data.region)
     playerCardSmall.value = player.value.data.card.small
-    getPlayerMatchList(nameTag) 
+    await getPlayerMatchList(nameTag, player.value.data.region) 
   }
 
 
-  async function getPlayerMatchList (nameTag: string) {
-    const data = await getMatchlist(nameTag, player.value.data.region)
+  async function getPlayerMatchList (nameTag: string, region: string) {
+    const data = await getMatchlist(nameTag, region)
     playerMatchlist.value = data
     console.log(playerMatchlist.value)
   }
